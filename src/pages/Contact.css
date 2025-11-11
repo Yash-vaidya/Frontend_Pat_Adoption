@@ -1,0 +1,100 @@
+.animal-card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.animal-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding: 30px;
+  margin: 50px auto;
+  width: 80%;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+}
+
+.contact-container:hover {
+  box-shadow: 10px 10px 10px #ffe5e5;
+  transform: translateY(-10px);
+}
+
+.contact-left,
+.contact-right {
+  flex: 1;
+  padding: 20px;
+}
+
+.contact-left {
+  border-right: 2px solid #ffd6d6;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.contact-container:hover .contact-left {
+  color: #e63946;
+}
+
+.contact-right h2 {
+  color: #e63946;
+}
+
+.contact-right p {
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-left {
+    border-right: none;
+    border-bottom: 2px solid #ffd6d6;
+  }
+}
+
+/* -------------------- Neon Light Green Hover -------------------- */
+.neon-hover-dark {
+  color: #222;
+  transition: all 0.4s ease;
+}
+
+.neon-hover-dark:hover {
+  color: #90ee90;
+  text-shadow: 0 0 8px #90ee90, 0 0 15px #90ee90, 0 0 25px #32cd32,
+               0 0 50px #32cd32;
+  transform: scale(1.05);
+}
+
+.pastel-card {
+  transition: all 0.4s ease;
+}
+
+.pastel-card:hover {
+  background-color: #90ee90; 
+  box-shadow: 0 10px 25px rgba(0, 255, 0, 0.3);
+  transform: scale(1.05);
+}
+.pastel-card {
+  transition: all 0.4s ease;
+}
+
+.pastel-card:hover {
+  background-color: #90ee90; 
+  box-shadow: 0 10px 25px rgba(0, 255, 0, 0.3);
+  transform: scale(1.05);
+}
+.pastel-card .neon-hover-dark:hover {
+  color: inherit; 
+  text-shadow: none; 
+  transform: none;
+}
