@@ -5,7 +5,6 @@ const About = () => {
   return (
     <>
       <div className="about-container">
-        
         <div className="about-container-img">
           <div className="overlay d-flex align-items-center justify-content-center">
             <div className="text-center px-3 px-md-5">
@@ -24,7 +23,7 @@ const About = () => {
           </div>
         </div>
         <div className="container my-5 about-mission">
-          <h2 className="text-center neon-hover-dark">Our Mission</h2>
+          <h2 className="text-center ">Our Mission</h2>
           <p className="text-center neon-hover-dark mx-auto col-12 col-sm-10 col-md-8">
             Our mission is to rescue, care for, and find loving homes for
             animals in need. We aim to educate the community on responsible pet
@@ -37,9 +36,7 @@ const About = () => {
             <div className="col-12 col-sm-6 col-md-4">
               <div className="card shadow h-100 service">
                 <div className="card-body pastel-yellow">
-                  <h2 className="card-title neon-hover-dark fw-bold">
-                    Rescue & Care
-                  </h2>
+                  <h2 className="card-title  fw-bold">Rescue & Care</h2>
                   <p className="card-text">
                     We rescue abandoned, injured, and stray animals and provide
                     them with medical care and shelter.
@@ -51,9 +48,7 @@ const About = () => {
             <div className="col-12 col-sm-6 col-md-4">
               <div className="card shadow h-100 service-card">
                 <div className="card-body pastel-orange">
-                  <h2 className="card-title neon-hover-dark fw-bold">
-                    Adoption Services
-                  </h2>
+                  <h2 className="card-title  fw-bold">Adoption Services</h2>
                   <p className="card-text neon-hover">
                     We help match loving families with animals looking for
                     forever homes.
@@ -65,9 +60,7 @@ const About = () => {
             <div className="col-12 col-sm-6 col-md-4">
               <div className="card shadow h-100 service-card">
                 <div className="card-body pastel-pink">
-                  <h2 className="card-title neon-hover-dark fw-bold">
-                    Awareness & Education
-                  </h2>
+                  <h2 className="card-title  fw-bold">Awareness & Education</h2>
                   <p className="card-text neon-hover">
                     We educate the community about responsible pet ownership and
                     animal welfare.

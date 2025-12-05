@@ -1,18 +1,86 @@
 {
   "animals": [
-    { "id": 1, "name": "Buddy", "age": "2 years", "breed": "Labrador", "price": "5000", "stock": 3 },
-    { "id": 2, "name": "Kitty", "age": "1 year", "breed": "Persian Cat", "price": "3000", "stock": 5 },
-    { "id": 3, "name": "Bear", "age": "3 years", "breed": "Brown Bear", "price": "10000", "stock": 1 },
-    { "id": 4, "name": "Coco", "age": "2 years", "breed": "Cockatoo", "price": "4500", "stock": 2 },
-    { "id": 5, "name": "Max", "age": "4 years", "breed": "Bulldog", "price": "6000", "stock": 2 },
-    { "id": 6, "name": "Luna", "age": "1 year", "breed": "Siamese Cat", "price": "3500", "stock": 4 },
-    { "id": 7, "name": "Charlie", "age": "3 years", "breed": "Beagle", "price": "5500", "stock": 3 },
-    { "id": 8, "name": "Milo", "age": "2 years", "breed": "Golden Retriever", "price": "7000", "stock": 2 },
-    { "id": 9, "name": "Daisy", "age": "1.5 years", "breed": "Parrot", "price": "4000", "stock": 5 },
-    { "id": 10, "name": "Rocky", "age": "3 years", "breed": "German Shepherd", "price": "8000", "stock": 1 }
+    {
+      "id": "1",
+      "name": "Buddy",
+      "age": "2 years",
+      "breed": "Labrador",
+      "price": "5000",
+      "stock": 3
+    },
+    {
+      "id": "2",
+      "name": "Kitty",
+      "age": "1 year",
+      "breed": "Persian Cat",
+      "price": "3000",
+      "stock": 5
+    },
+    {
+      "id": "3",
+      "name": "Bear",
+      "age": "3 years",
+      "breed": "Brown Bear",
+      "price": "10000",
+      "stock": 1
+    },
+    {
+      "id": "4",
+      "name": "Coco",
+      "age": "2 years",
+      "breed": "Cockatoo",
+      "price": "4500",
+      "stock": 2
+    },
+    {
+      "id": "5",
+      "name": "Max",
+      "age": "4 years",
+      "breed": "Bulldog",
+      "price": "6000",
+      "stock": 2
+    },
+    {
+      "id": "6",
+      "name": "Luna",
+      "age": "1 year",
+      "breed": "Siamese Cat",
+      "price": "3500",
+      "stock": 4
+    },
+    {
+      "id": "7",
+      "name": "Charlie",
+      "age": "3 years",
+      "breed": "Beagle",
+      "price": "5500",
+      "stock": 3
+    },
+    {
+      "id": "8",
+      "name": "Milo",
+      "age": "2 years",
+      "breed": "Golden Retriever",
+      "price": "7000",
+      "stock": 2
+    },
+    {
+      "id": "9",
+      "name": "Daisy",
+      "age": "1.5 years",
+      "breed": "Parrot",
+      "price": "4000",
+      "stock": 5
+    },
+    {
+      "id": "10",
+      "name": "Rocky",
+      "age": "3 years",
+      "breed": "German Shepherd",
+      "price": "8000",
+      "stock": 1
+    }
   ],
-
-
   "adoptions": [
     {
       "id": "c084",
@@ -37,9 +105,16 @@
       "mobile": "7418529635",
       "photo": "photo.jpg",
       "animal": "Bulldog"
+    },
+    {
+      "id": "10c7",
+      "name": "amar ambhore ",
+      "email": "amar@gmail.com",
+      "mobile": "9284108207",
+      "photo": "24618-1920x1080-desktop-1080p-demon-slayer-kimetsu-no-yaiba-wallpaper-image.jpg",
+      "animal": "Bulldog"
     }
   ],
-
   "sold": [
     {
       "id": "1",

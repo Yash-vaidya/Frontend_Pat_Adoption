@@ -4,7 +4,7 @@ import "./Navbar.css";
 
 const Navbar = () => {
   return (
-    <nav className="navbar navbar-expand-lg custom-navbar shadow-sm fixed-top">
+    <nav className="navbar navbar-expand-lg custom-navbar shadow-sm ">
       <div className="container">
         <Link className="navbar-brand neon-text" to="/">
           Pet Adoption

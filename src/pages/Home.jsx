@@ -3,15 +3,12 @@ import { Link } from "react-router-dom";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import "./Home.css";
-
 import slide1 from "../assets/imgs/slide1.png";
 import slide2 from "../assets/imgs/slide2.png";
 import slide3 from "../assets/imgs/slide3.png";
-
 import bunny from "../assets/imgs/dogg.png";
 import kitty from "../assets/imgs/kitty.png";
 import bear from "../assets/imgs/bear.png";
-
 import About from "./About";
 import Contact from "./Contact";
 
@@ -19,7 +16,6 @@ const Home = () => {
   useEffect(() => {
     AOS.init({ duration: 1000, once: true });
   }, []);
-
   const featuredAnimals = [
     {
       id: 1,
@@ -43,7 +39,6 @@ const Home = () => {
 
   return (
     <div className="home-container">
-      {/* Carousel Section */}
       <div id="homeCarousel" className="carousel slide" data-bs-ride="carousel">
         <div className="carousel-indicators">
           <button
@@ -90,7 +85,10 @@ const Home = () => {
           data-bs-target="#homeCarousel"
           data-bs-slide="prev"
         >
-          <span className="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span
+            className="carousel-control-prev-icon"
+            aria-hidden="true"
+          ></span>
           <span className="visually-hidden">Previous</span>
         </button>
         <button
@@ -99,33 +97,28 @@ const Home = () => {
           data-bs-target="#homeCarousel"
           data-bs-slide="next"
         >
-          <span className="carousel-control-next-icon" aria-hidden="true"></span>
+          <span
+            className="carousel-control-next-icon"
+            aria-hidden="true"
+          ></span>
           <span className="visually-hidden">Next</span>
         </button>
       </div>
-
-      {/* Marquee */}
       <div className="my-3">
         <marquee direction="right">
-          <h2 className="neon-hover-dark text-uppercase text-center px-2">
+          <h2 className="fw-bold text-uppercase text-center px-2">
             Get your best friend here
           </h2>
         </marquee>
       </div>
-
-      {/* Intro Section */}
       <section className="container my-5 px-3 px-sm-5">
-        <h2 className="text-center mb-4 neon-hover-dark">
-          Welcome to Pet Adoption
-        </h2>
+        <h2 className="text-center mb-4 text-light">Welcome to Pet Adoption</h2>
         <h5 className="text-center text-muted fw-normal">
           We are dedicated to finding loving homes for animals. Explore our
           collection of adorable pets ready to be adopted. Join our community
           and make a difference in an animal’s life!
         </h5>
       </section>
-
-      {/* Best Animals Section */}
       <section className="container my-5">
         <h2 className="text-center mb-4 neon-hover-dark">Best Animals</h2>
 
@@ -151,10 +144,7 @@ const Home = () => {
                     <div className="card-overlay">
                       <h5 className="fw-bold">{animal.name}</h5>
                       <p>{animal.desc}</p>
-                      <Link
-                        to="/adopt"
-                        className="btn btn-success btn-lg mt-2"
-                      >
+                      <Link to="/adopt" className="btn btn-success btn-lg mt-2">
                         Adopt Me
                       </Link>
                     </div>
@@ -165,8 +155,6 @@ const Home = () => {
           })}
         </div>
       </section>
-
-      {/* About and Contact Sections */}
       <About />
       <Contact />
     </div>

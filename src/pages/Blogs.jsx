@@ -1,7 +1,5 @@
 import React from "react";
 import "./Blogs.css";
-
-// ✅ Importing images
 import buddy from "../assets/imgs/dogg.png";
 import kitty from "../assets/imgs/kitty.png";
 import bull from "../assets/imgs/Bulldog.png";

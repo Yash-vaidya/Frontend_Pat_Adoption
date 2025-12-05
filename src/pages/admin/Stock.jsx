@@ -41,9 +41,8 @@ const Stock = () => {
     <div className="container my-5">
       <h2 className="text-center mb-4 text-primary fw-bold">🐾 Animal Stock Dashboard</h2>
 
-      {/* Charts Section */}
       <div className="row mb-5">
-        {/* Pie Chart */}
+
         <div className="col-md-6 mb-4">
           <div className="card shadow-sm p-3 h-100">
             <h5 className="text-center text-success">Stock Distribution (Pie Chart)</h5>
@@ -68,8 +67,6 @@ const Stock = () => {
             </ResponsiveContainer>
           </div>
         </div>
-
-        {/* Bar Chart */}
         <div className="col-md-6 mb-4">
           <div className="card shadow-sm p-3 h-100">
             <h5 className="text-center text-warning">Animal Stock (Bar Chart)</h5>
@@ -86,10 +83,7 @@ const Stock = () => {
           </div>
         </div>
       </div>
-
-      {/* Line and Area Charts */}
       <div className="row mb-5">
-        {/* Line Chart */}
         <div className="col-md-6 mb-4">
           <div className="card shadow-sm p-3 h-100">
             <h5 className="text-center text-primary">Stock Tracking (Line Chart)</h5>
@@ -105,8 +99,6 @@ const Stock = () => {
             </ResponsiveContainer>
           </div>
         </div>
-
-        {/* Area Chart */}
         <div className="col-md-6 mb-4">
           <div className="card shadow-sm p-3 h-100">
             <h5 className="text-center text-danger">Stock Flow (Area Chart)</h5>
@@ -134,8 +126,6 @@ const Stock = () => {
           </div>
         </div>
       </div>
-
-      {/* Existing Cards */}
       <div className="row">
         {animals.map((a) => (
           <div key={a.id} className="col-md-4 mb-4">

@@ -1,4 +1,3 @@
-import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
@@ -23,7 +22,7 @@ const App = () => {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/adopt" element={<AdoptPet />} />
-        <Route path="/blogs" element={<Blogs />} /> {/* ⬅ added Blogs route */}
+        <Route path="/blogs" element={<Blogs />} /> 
         <Route path="/admin" element={<AdminLogin />} />
         <Route path="*" element={<Home />} />
         <Route path="/admin/dashboard" element={<Dashboard />}>
